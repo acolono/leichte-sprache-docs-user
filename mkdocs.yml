@@ -1,0 +1,118 @@
+site_name: Leichte Sprache Checker - Bedienungsanleitung
+site_description: Benutzer-Dokumentation für den Leichte Sprache Checker - Anleitungen, Funktionen und häufige Fragen für Anwender:innen
+site_author: ACOLONO GmbH
+site_url: https://docs.leichte-sprache.ai/
+
+repo_name: acolono/leichte-sprache
+repo_url: https://github.com/acolono/leichte-sprache
+edit_uri: edit/main/docs/
+
+nav:
+  - Startseite: index.md
+  - Über den Checker:
+    - Was ist der Checker?: ueber/was-ist-es.md
+    - Für wen ist er?: ueber/zielgruppen.md
+    - Wie funktioniert er?: ueber/funktionsweise.md
+  - Erste Schritte:
+    - Überblick: erste-schritte/ueberblick.md
+    - Ihr erster Text: erste-schritte/erster-text.md
+  - Anleitungen:
+    - Text übersetzen: anleitungen/text-uebersetzen.md
+    - Text prüfen: anleitungen/text-pruefen.md
+    - Export & Download: anleitungen/export-download.md
+  - Funktionen im Überblick:
+    - Editor & Vorschau: funktionen/editor-vorschau.md
+    - Bearbeitungsmodus: funktionen/bearbeitungsmodus.md
+    - HIX-Score & Bewertung: funktionen/hix-score.md
+  - Browser-Extension:
+    - Überblick: browser-extension/ueberblick.md
+    - Installation: browser-extension/installation.md
+    - Nutzung: browser-extension/nutzung.md
+    - Einstellungen: browser-extension/einstellungen.md
+  - Barrierefreiheit: barrierefreiheit/index.md
+  - Häufige Fragen (FAQ): faq.md
+
+theme:
+  name: material
+  language: de
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Zum dunklen Modus wechseln
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Zum hellen Modus wechseln
+  font:
+    text: Atkinson Hyperlegible
+    code: Roboto Mono
+
+plugins:
+  - search:
+      lang:
+        - de
+        - en
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      title: Auf dieser Seite
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/acolono/leichte-sprache
+      name: GitHub Repository
+    - icon: fontawesome/solid/globe
+      link: https://www.leichte-sprache.ai/
+      name: Webseite
+
+copyright: Copyright &copy; 2026 ACOLONO GmbH. Lizenziert unter <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>.
+
+dev_addr: '127.0.0.1:8081'
+
+docs_dir: src
+site_dir: docs
+strict: false
+use_directory_urls: false
